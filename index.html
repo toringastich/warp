@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Warp — Matrix Visualizer</title>
+    <meta
+      name="description"
+      content="A Desmos-style sandbox for linear algebra. Type a matrix and watch space warp — in 2D and 3D, with eigenvectors, determinants, symbolic algebra in x, y, z, and shareable URLs. No backend."
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="canonical" href="https://warp.us.com/" />
+    <meta name="theme-color" content="#2d70b3" />
+
+    <!-- Social previews -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://warp.us.com/" />
+    <meta property="og:title" content="Warp — Type a matrix. Watch space warp." />
+    <meta
+      property="og:description"
+      content="A Desmos-style sandbox for linear algebra in 2D and 3D: eigenvectors, determinants, symbolic algebra in x, y, z, divergence & curl, shareable URLs. Fully client-side."
+    />
+    <meta property="og:image" content="https://warp.us.com/social-card.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Warp — Type a matrix. Watch space warp." />
+    <meta
+      name="twitter:description"
+      content="A Desmos-style sandbox for linear algebra in 2D and 3D — eigenvectors, determinants, symbolic algebra, shareable URLs."
+    />
+    <meta name="twitter:image" content="https://warp.us.com/social-card.png" />
+
+    <!-- Analytics lives in src/analytics.ts — one place that owns the
+         measurement ID, the iframe/localhost gating that used to sit here,
+         and the custom events. -->
+    <!-- What a crawler or a visitor without JavaScript sees, and what a slow
+         connection reads while the app loads. React replaces it on mount. The
+         delay keeps a normal load from flashing it; embeds never show it.
+         Keep it true to what the app does. -->
+    <style>
+      .intro { max-width: 620px; margin: 0 auto; padding: 48px 24px; line-height: 1.6;
+        font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif; color: #2b2f36;
+        animation: intro-in 0.3s 0.8s both; }
+      .intro h1 { margin: 0 0 12px; font-size: 30px; line-height: 1.2; }
+      .intro p, .intro li { color: #5f6773; }
+      .intro a { color: #2d70b3; font-weight: 600; }
+      .embedded .intro { display: none; }
+      @keyframes intro-in { from { opacity: 0; } }
+    </style>
+    <script>
+      if (window.self !== window.top) document.documentElement.classList.add("embedded");
+    </script>
+    <script type="module" crossorigin src="./assets/index-BwbmOIkd.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BEWJfhNP.css">
+  </head>
+  <body>
+    <div id="root">
+      <main class="intro">
+        <h1>Warp: a matrix visualizer in 2D and 3D</h1>
+        <p>
+          Type a matrix and watch it transform space. Warp draws where the grid
+          and the basis vectors land, and shows the determinant as the area or
+          volume they span. Free, with no account and nothing to install.
+        </p>
+        <ul>
+          <li>Animate 2×2 and 3×3 linear transformations from the identity to your matrix.</li>
+          <li>See eigenvectors stay on their lines while other vectors turn.</li>
+          <li>Multiply matrices and watch the product play out one factor at a time.</li>
+          <li>Turn a circle or sphere into an ellipse and read off the singular values (SVD).</li>
+          <li>Plot vectors, projections and cross products, and drive them with sliders.</li>
+          <li>Share any scene by copying its link.</li>
+        </ul>
+        <noscript><p><strong>Warp needs JavaScript to run.</strong></p></noscript>
+        <p>
+          New to this? Read the
+          <a href="https://toringastich.github.io/warp-lessons/">interactive lessons</a>
+          on determinants, eigenvectors, singular values and the cross product.
+          Teaching a class? Start with
+          <a href="https://secantlabs.org/teachers/">ten ready-made scenes</a>. For
+          vector fields, try <a href="https://secantlabs.org/flux/">Flux</a>. Both come
+          from <a href="https://secantlabs.org/">Secant Labs</a>.
+        </p>
+      </main>
+    </div>
+  </body>
+</html>
