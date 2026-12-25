@@ -1,4 +1,5 @@
 import { useRef, useState } from "react";
+import { FLUX_URL, LESSONS_URL, SECANT_LABS_URL } from "../config";
 import { parseBinding } from "../lib/expr";
 import {
   type Mode,
@@ -7,6 +8,10 @@ import {
   type RowKind,
   type RowResult,
 } from "../rows";
+
+// Embedded scenes drop the links to the other tools, like the rest of the chrome.
+const EMBEDDED =
+  typeof window !== "undefined" && window.self !== window.top;
 
 interface Props {
   mode: Mode;
@@ -557,6 +562,19 @@ export default function ExpressionList(props: Props) {
         {mode === "3d"
           ? "Drag to orbit · scroll to zoom"
           : "Drag to pan · scroll to zoom"}
+        {!EMBEDDED && (
+          <nav className="family" aria-label="More from Secant Labs">
+            <a href={LESSONS_URL} target="_blank" rel="noopener">
+              Lessons
+            </a>
+            <a href={FLUX_URL} target="_blank" rel="noopener">
+              Flux: vector fields
+            </a>
+            <a href={SECANT_LABS_URL} target="_blank" rel="noopener">
+              Secant Labs
+            </a>
+          </nav>
+        )}
       </footer>
     </aside>
   );

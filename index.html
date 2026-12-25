@@ -34,9 +34,51 @@
     <!-- Analytics lives in src/analytics.ts — one place that owns the
          measurement ID, the iframe/localhost gating that used to sit here,
          and the custom events. -->
+    <!-- What a crawler or a visitor without JavaScript sees, and what a slow
+         connection reads while the app loads. React replaces it on mount. The
+         delay keeps a normal load from flashing it; embeds never show it.
+         Keep it true to what the app does. -->
+    <style>
+      .intro { max-width: 620px; margin: 0 auto; padding: 48px 24px; line-height: 1.6;
+        font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif; color: #2b2f36;
+        animation: intro-in 0.3s 0.8s both; }
+      .intro h1 { margin: 0 0 12px; font-size: 30px; line-height: 1.2; }
+      .intro p, .intro li { color: #5f6773; }
+      .intro a { color: #2d70b3; font-weight: 600; }
+      .embedded .intro { display: none; }
+      @keyframes intro-in { from { opacity: 0; } }
+    </style>
+    <script>
+      if (window.self !== window.top) document.documentElement.classList.add("embedded");
+    </script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <main class="intro">
+        <h1>Warp: a matrix visualizer in 2D and 3D</h1>
+        <p>
+          Type a matrix and watch it transform space. Warp draws where the grid
+          and the basis vectors land, and shows the determinant as the area or
+          volume they span. Free, with no account and nothing to install.
+        </p>
+        <ul>
+          <li>Animate 2×2 and 3×3 linear transformations from the identity to your matrix.</li>
+          <li>See eigenvectors stay on their lines while other vectors turn.</li>
+          <li>Multiply matrices and watch the product play out one factor at a time.</li>
+          <li>Turn a circle or sphere into an ellipse and read off the singular values (SVD).</li>
+          <li>Plot vectors, projections and cross products, and drive them with sliders.</li>
+          <li>Share any scene by copying its link.</li>
+        </ul>
+        <noscript><p><strong>Warp needs JavaScript to run.</strong></p></noscript>
+        <p>
+          New to this? Read the
+          <a href="https://toringastich.github.io/warp-lessons/">interactive lessons</a>
+          on determinants, eigenvectors, singular values and the cross product. For
+          vector fields, try <a href="https://secantlabs.org/flux/">Flux</a>. Both come
+          from <a href="https://secantlabs.org/">Secant Labs</a>.
+        </p>
+      </main>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

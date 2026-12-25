@@ -23,3 +23,8 @@ export const TELEMETRY_EVENT_BUDGET = 40;
 /** Where the floating Feedback button points (Google Form -> Sheet). */
 export const FEEDBACK_URL =
   "https://docs.google.com/forms/d/e/1FAIpQLSefVUq7YqCi0UoJetDCnbdD-HuDWf8xdhAXw1tHhClZKev4fw/viewform";
+
+/** The rest of the family, linked from the sidebar footer. */
+export const LESSONS_URL = "https://toringastich.github.io/warp-lessons/";
+export const FLUX_URL = "https://secantlabs.org/flux/";
+export const SECANT_LABS_URL = "https://secantlabs.org/";

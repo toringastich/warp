@@ -542,6 +542,23 @@ body,
   border-top: 1px solid var(--line);
 }
 
+/* Links to the other tools; hidden in embeds. */
+.family {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2px 14px;
+  margin-top: 6px;
+}
+.family a {
+  color: var(--blue);
+  font-weight: 600;
+  text-decoration: none;
+}
+.family a:hover {
+  text-decoration: underline;
+}
+
 /* ---------- Sidebar resizer ---------- */
 .sidebar-resizer {
   flex: 0 0 10px;
