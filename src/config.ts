@@ -27,4 +27,5 @@ export const FEEDBACK_URL =
 /** The rest of the family, linked from the sidebar footer. */
 export const LESSONS_URL = "https://toringastich.github.io/warp-lessons/";
 export const FLUX_URL = "https://secantlabs.org/flux/";
+export const TEACHERS_URL = "https://secantlabs.org/teachers/";
 export const SECANT_LABS_URL = "https://secantlabs.org/";

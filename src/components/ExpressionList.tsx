@@ -1,5 +1,5 @@
 import { useRef, useState } from "react";
-import { FLUX_URL, LESSONS_URL, SECANT_LABS_URL } from "../config";
+import { FLUX_URL, LESSONS_URL, SECANT_LABS_URL, TEACHERS_URL } from "../config";
 import { parseBinding } from "../lib/expr";
 import {
   type Mode,
@@ -569,6 +569,9 @@ export default function ExpressionList(props: Props) {
             </a>
             <a href={FLUX_URL} target="_blank" rel="noopener">
               Flux: vector fields
+            </a>
+            <a href={TEACHERS_URL} target="_blank" rel="noopener">
+              For teachers
             </a>
             <a href={SECANT_LABS_URL} target="_blank" rel="noopener">
               Secant Labs

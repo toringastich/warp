@@ -146,8 +146,18 @@ composition stages), and export.
 
 ## Copyright (c) 2026 Secant Labs. All rights reserved.
 
-This software is proprietary. No license, express or implied, is granted
-to use, copy, modify, merge, publish, distribute, sublicense, or sell
-copies of this software except under separate written agreement.
+**Free for any class.** Teachers and students may, without asking:
+
+- link to, assign and project Warp, Flux and Warp Lessons
+- embed them in course sites, slides and free online textbooks
+- use screenshots and recordings in lectures, handouts and papers
+
+If you publish something that uses them, please credit "Warp by Secant Labs"
+with a link to warp.us.com. More at https://secantlabs.org/teachers/.
+
+Otherwise this software is proprietary. Except as stated above, no license,
+express or implied, is granted to use, copy, modify, merge, publish,
+distribute, sublicense, or sell copies of this software except under separate
+written agreement.
 
 For licensing inquiries: toringastich@gmail.com
